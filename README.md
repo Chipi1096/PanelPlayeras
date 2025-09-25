@@ -4,7 +4,7 @@
 
 ---
 
-## 🚀 Elevator Pitch
+## 🚀 Características Generales
 
 - Visor industrial de imágenes actualizado automáticamente.  
 - Compatible con **NAS y Backblaze B2**.  
@@ -75,7 +75,7 @@
 
 ---
 
-## 🎯 Por qué interesa a un reclutador
+## 🎯 Por qué es relevante
 
 - Proyecto real de integración **on-premise + cloud**.  
 - Diseño robusto orientado a **producción**: resiliencia, observabilidad y escalabilidad.  
